@@ -13,7 +13,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.9daf3a5d.svg"/><img src="./atelier/languages.d0019291.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.2787b6a8.svg"/><img src="./atelier/activity.d8c94225.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.9c4acbe6.svg"/><img src="./atelier/activity.2f16219f.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/lucifer-grokbot/clawbackshield"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.6b8074c7.svg"/><img src="./atelier/repo-1.59ca9d25.svg" width="49%" alt="clawbackshield"/></picture></a>
@@ -21,6 +21,6 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stack-dark.130072db.svg"/><img src="./atelier/stack.ca2589e3.svg" width="100%" alt="Tech stack"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.87652b90.svg"/><img src="./atelier/footer.5d70ea2a.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.621cf555.svg"/><img src="./atelier/footer.9d7a8043.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
